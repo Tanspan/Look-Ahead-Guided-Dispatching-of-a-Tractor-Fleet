@@ -107,3 +107,6 @@ DAgger , Imitation Learning , INT8 Quantization
 
 **Research Areas:** Agricultural AI , Digital Twins , Intelligent
 Scheduling , Reinforcement Learning , Imitation Learning , Edge AI
+
+
+[Project_Presentation 1.pptx](https://github.com/user-attachments/files/36559120/Project_Presentation.1.pptx)
